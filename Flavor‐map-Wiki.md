@@ -1,2 +1,0 @@
-# Flavor-map 서버 작업일지 및 특이사항
-[1. 서버 어플리케이션을 만들기 앞서 겪은 과정들](https://github.com/wasingun/flavor-map-server/wiki/1.-%EC%84%9C%EB%B2%84-%EC%96%B4%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EC%95%9E%EC%84%9C-%EA%B2%AA%EC%9D%80-%EA%B3%BC%EC%A0%95%EB%93%A4)
